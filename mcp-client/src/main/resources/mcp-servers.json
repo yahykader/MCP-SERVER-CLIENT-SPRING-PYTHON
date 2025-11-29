@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "Python-MCP-Server": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--with",
+        "mcp[cli]",
+        "mcp",
+        "run",
+        "D:/Formation-DATA-2024/IA-Genrative/TP/mcp-spring-python/mcp-python-server/mcp-server.py"
+      ]
+    }
+  }
+}
